@@ -1,0 +1,15 @@
+Welcome to the **Unboxd**!
+
+This project demonstrates another flavor of using Clean architecture, MVVM and MVI, coroutines and flow, ROOM, Retrofit to design and develop a reliable, scalable, and maintainable E-commerce Android app. 
+
+When we run the app, it loads data from the cache, and if there is not any, it first loads data from api, stores it in local db and then displays the products.
+
+We can also search in products, see a product details, and add/remove products to/from wishlist.
+
+
+
+ 
+
+
+
+
